@@ -1,4 +1,17 @@
-![](https://d2t38yfwlf7eqe.cloudfront.net/StyleLibrary/themes/Intranet/images/logo.png)
-![](http://universidadescolombia.co/wp-content/uploads/2015/09/universidad-de-los-andes-300x172.jpg)
-Prototipo de proyecto 3, catálogo de sismos.
+<div  >
+        <img src="https://d2t38yfwlf7eqe.cloudfront.net/StyleLibrary/themes/Intranet/images/logo.png" data-canonical-   src="https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png" width="200"  />
+</div>
+
+<div alight="center" >
+   <p>
+        ---- Prototipo ---- <br>
+        Catálogo de sismos. <br>
+        Universidad de los Andes.
+   </p>
+</div>
+
+<div >
+       <img src="http://universidadescolombia.co/wp-content/uploads/2015/09/universidad-de-los-andes-300x172.jpg" data-canonical-src="https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png" width="200"  />
+       <br>
+</div>
 
